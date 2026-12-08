@@ -73,5 +73,6 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). With a coding agent, point it at [SKILL.
 
 ## Credits and license
 
-This project's code is MIT. Most icon shapes come from Kubai Icons, also MIT.
+This project's code is MIT. Most icon shapes, and the way their inner parts move, come from
+[Kubai Icons](https://github.com/kubai087/kubai-icons), also MIT. Built with help from Claude.
 Keep [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) with any copy, commercial or not.
