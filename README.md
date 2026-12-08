@@ -1,4 +1,4 @@
-# Stillness Icons
+# Lexicons
 
 Soft, puffy icons that move and make a quiet sound. A personal side project.
 
@@ -19,12 +19,12 @@ npm test
 This package is not on npm. Install it from GitHub (a bundler such as Vite is needed):
 
 ```bash
-npm install github:boosquack/stillness-icons
+npm install github:boosquack/lexicons
 ```
 
 ```js
-import { mount } from 'stillness-icons';
-import apple from 'stillness-icons/icons/apple';
+import { mount } from '@boosquack/lexicons';
+import apple from '@boosquack/lexicons/icons/apple';
 
 mount(document.querySelector('#slot'), apple, { size: 64 });
 ```
@@ -32,21 +32,21 @@ mount(document.querySelector('#slot'), apple, { size: 64 });
 Web component:
 
 ```js
-import 'stillness-icons/element';
+import '@boosquack/lexicons/element';
 ```
 
 ```html
-<stillness-icon name="apple" size="64" label="Apple"></stillness-icon>
-<stillness-icon name="bee" sound="off"></stillness-icon>
+<lex-icon name="apple" size="64" label="Apple"></lex-icon>
+<lex-icon name="bee" sound="off"></lex-icon>
 ```
 
 React:
 
 ```jsx
-import { Stillness } from 'stillness-icons/react';
-import bath from 'stillness-icons/icons/bath';
+import { Lexicon } from '@boosquack/lexicons/react';
+import bath from '@boosquack/lexicons/icons/bath';
 
-<Stillness icon={bath} size={64} />
+<Lexicon icon={bath} size={64} />
 ```
 
 Static SVG (no motion or sound): the files in `svg/`.

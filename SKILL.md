@@ -1,9 +1,9 @@
 ---
-name: stillness-icon
-description: Add or revise an icon in the Stillness Icons repo, with its shape, color, motion and quiet sound. Use when asked for a new Stillness icon or to change one.
+name: lexicons-icon
+description: Add or revise an icon in the Lexicons repo, with its shape, color, motion and quiet sound. Use when asked for a new Lexicons icon or to change one.
 ---
 
-# Drawing a Stillness icon
+# Drawing a Lexicons icon
 
 Read `CONTRIBUTING.md`, then two files in `src/icons/`: `singing-bowl.js` and one close to what you are making.
 

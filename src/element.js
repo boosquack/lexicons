@@ -1,8 +1,8 @@
-// <stillness-icon name="apple" size="64"></stillness-icon>
+// <lex-icon name="apple" size="64"></lex-icon>
 import { mount } from './mount.js';
 import { icons } from './index.js';
 
-class StillnessIcon extends HTMLElement {
+class LexIcon extends HTMLElement {
   static observedAttributes = ['name', 'size', 'trigger', 'sound', 'label'];
   connectedCallback() { this.draw(); }
   disconnectedCallback() { this.handle?.destroy(); this.handle = null; }
@@ -21,5 +21,5 @@ class StillnessIcon extends HTMLElement {
   }
 }
 
-if (!customElements.get('stillness-icon')) customElements.define('stillness-icon', StillnessIcon);
-export { StillnessIcon };
+if (!customElements.get('lex-icon')) customElements.define('lex-icon', LexIcon);
+export { LexIcon };

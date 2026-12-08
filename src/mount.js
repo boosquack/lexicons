@@ -12,8 +12,8 @@ function addStyles() {
   if (styled) return;
   styled = true;
   const s = document.createElement('style');
-  s.textContent = '.stillness{position:relative;display:inline-block;line-height:0}.stillness>svg{width:100%;height:100%;overflow:visible}' +
-    '.stillness .fx{position:absolute;left:50%;top:50%;pointer-events:none;z-index:3;display:block;box-sizing:border-box}.stillness .fx svg{width:100%;height:100%;display:block}';
+  s.textContent = '.lex-host{position:relative;display:inline-block;line-height:0}.lex-host>svg{width:100%;height:100%;overflow:visible}' +
+    '.lex-host .fx{position:absolute;left:50%;top:50%;pointer-events:none;z-index:3;display:block;box-sizing:border-box}.lex-host .fx svg{width:100%;height:100%;display:block}';
   document.head.appendChild(s);
 }
 
@@ -24,7 +24,7 @@ function addStyles() {
 export function mount(target, icon, { size = 48, trigger = 'hover', sound = true, volume = 0.6, label } = {}) {
   addStyles();
   const host = document.createElement('span');
-  host.className = 'stillness';
+  host.className = 'lex-host';
   host.style.width = host.style.height = typeof size === 'number' ? `${size}px` : size;
   if (label) { host.setAttribute('role', 'img'); host.setAttribute('aria-label', label); }
   else host.setAttribute('aria-hidden', 'true');
