@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stillness Icons</title>
+<style>
+  :root { --paper:#f6f4f1; --card:#fff; --ink:#27242a; --soft:#6b656d; --line:#e2ddd8 }
+  @media (prefers-color-scheme: dark) { :root { color-scheme:dark; --paper:#17161a; --card:#211f25; --ink:#efecf0; --soft:#a29ca6; --line:#35323a } }
+  body { margin:0; background:var(--paper); color:var(--ink); font:15px/1.55 system-ui,sans-serif; overflow-x:hidden }
+  main { max-width:980px; margin:0 auto; padding:28px 16px 48px }
+  h1 { margin:0; font-size:28px } p { color:var(--soft) }
+  .bar { display:flex; flex-wrap:wrap; gap:10px; margin:16px 0 }
+  input, button { font:inherit; color:inherit; background:var(--card); border:1px solid var(--line); border-radius:999px; padding:7px 15px }
+  input { flex:1; min-width:180px } button { cursor:pointer }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(112px,1fr)); gap:8px }
+  .grid button { border-radius:14px; padding:18px 4px 8px; display:flex; flex-direction:column; align-items:center; gap:10px }
+  .grid button[hidden] { display:none } .grid small { font-size:11px; color:var(--soft) }
+  pre { white-space:pre-wrap; font-size:11px }
+</style>
+</head>
+<body>
+<main>
+  <h1>Stillness Icons</h1>
+  <p>Hover to see an icon move. Tap it to hear its sound.</p>
+  <div class="bar"><input id="q" type="search" placeholder="Search icons" aria-label="Search icons"><button type="button" id="all">Move all</button></div>
+  <div class="grid" id="grid"></div>
+  <details><summary>Credits and licenses</summary><pre>__NOTICE__</pre></details>
+</main>
+<script>__SCRIPT__</script>
+</body>
+</html>

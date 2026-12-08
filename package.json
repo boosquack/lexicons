@@ -1,0 +1,44 @@
+{
+  "name": "stillness-icons",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Soft, puffy icons that move and make a quiet sound.",
+  "license": "MIT",
+  "exports": {
+    ".": "./src/index.js",
+    "./icons/*": "./src/icons/*.js",
+    "./element": "./src/element.js",
+    "./react": "./src/react.js",
+    "./svg/*": "./svg/*"
+  },
+  "files": [
+    "src",
+    "svg",
+    "LICENSE",
+    "THIRD_PARTY_NOTICES.md"
+  ],
+  "sideEffects": [
+    "./src/element.js"
+  ],
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test",
+    "site": "node scripts/build.mjs && node scripts/site.mjs"
+  },
+  "dependencies": {
+    "kubai-icons": "0.22.0"
+  },
+  "peerDependencies": {
+    "react": ">=18"
+  },
+  "peerDependenciesMeta": {
+    "react": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "jsdom": "^31.0.1"
+  }
+}
